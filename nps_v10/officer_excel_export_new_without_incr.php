@@ -659,8 +659,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $ids       = array_values(array_unique(array_filter(preg_split('/[\s,;]+/', $empFilter) ?: [], 'strlen')));
     $doExport  = isset($_POST['export']) && $_POST['export'] === '1';
 
-    if (!in_array($months, [3, 4], true)) {
-        $error = 'Please select 3 or 4 months.';
+    if (!in_array($months, [3, 4,5], true)) {
+        $error = 'Please select 3 or 4 or 5 months.';
     } else {
         try {
             $pdo = new PDO(DB_DSN, DB_USER, DB_PASS, [
@@ -831,6 +831,7 @@ table.calc{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px
         <option value="">— Select —</option>
         <option value="3" <?= $months === 3 ? 'selected' : '' ?> selected>3 Months</option>
         <option value="4" <?= $months === 4 ? 'selected' : '' ?>>4 Months</option>
+		<option value="5" <?= $months === 5 ? 'selected' : '' ?>>5 Months</option>
       </select>
     </div>
     <div class="field">

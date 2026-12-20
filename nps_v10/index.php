@@ -124,12 +124,17 @@
             <span class="txt"><strong>Office Order</strong><small>Standard format</small></span>
             <i class="fa fa-angle-right go"></i>
           </a>
-          <a href="officer_fix_match_ho.php" class="fix-link">
+          <a href="officer_fix_match_ho.php" class="fix-link"> 
             <span class="ico"><i class="fa fa-file-text-o"></i></span>
             <span class="txt"><strong>Pay Fixation HO Format</strong><small>Matches head office format</small></span>
             <i class="fa fa-angle-right go"></i>
           </a>
-          <a href="officer_excel_export_new.php" class="fix-link">
+          <!--<a href="officer_excel_export_new.php" class="fix-link">
+            <span class="ico"><i class="fa fa-files-o"></i></span>
+            <span class="txt"><strong>HO Format with Arrear</strong><small>Head office format + arrear</small></span>
+            <i class="fa fa-angle-right go"></i>
+          </a>-->
+		  <a href="officer_excel_export_new_without_incr.php" class="fix-link">
             <span class="ico"><i class="fa fa-files-o"></i></span>
             <span class="txt"><strong>HO Format with Arrear</strong><small>Head office format + arrear</small></span>
             <i class="fa fa-angle-right go"></i>

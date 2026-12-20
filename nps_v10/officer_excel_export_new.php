@@ -265,7 +265,8 @@ function calculate(array $emp, int $months, string $city): array {
 //     ];
 // }
 
-function buildOfficerExcelRow(array $r, int $months): array{
+function buildOfficerExcelRow(array $r, int $months): array
+{
     $emp = $r['employee'];
 
     $A = (float)$r['A'];
